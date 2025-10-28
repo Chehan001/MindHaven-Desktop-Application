@@ -1,0 +1,28 @@
+{
+  "name": "mindhaven",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.0",
+    "electron": "^38.4.0",
+    "electron-builder": "^26.0.12",
+    "vite": "^7.1.12"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "better-sqlite3": "^12.4.1",
+    "electron-is-dev": "^3.0.1",
+    "face-api.js": "^0.22.2",
+    "howler": "^2.2.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
